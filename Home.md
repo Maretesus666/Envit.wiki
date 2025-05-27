@@ -1,8 +1,4 @@
-Propuesta de tema 
-
-Programación sobre redes 
-
-Tema:Juego de truco 2D
+# Wiki Envit
 
 
 Integrantes del grupo: 
