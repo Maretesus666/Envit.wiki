@@ -1,8 +1,10 @@
 Propuesta de tema 
+
 Programación sobre redes 
+
 Tema:Juego de truco 2D
 
-Fecha: 20/04/24 
+
 Integrantes del grupo: 
 Francisco Colombo 
 Facundo Bellini
@@ -11,18 +13,6 @@ Profesor:Pablo Jasinski
 
 
 
-Tabla de Contenidos
-1 INTRODUCCIÓN 
-1.1	Objetivo	
-1.2	Alcance	
-2 TEMAS A INVESTIGAR
-3 DESCRIPCIÓN DE LA PROPUESTA	
-2.1	Tácticas de trabajo	
-2.2	Gráficos o bocetos ilustrativos	
-2.3	Otros aspectos a tener en cuenta	
-4 MULTIJUGADOR
-5 APORTES	
-6 APROBACIÓN
 
 introducción
 Objetivo
