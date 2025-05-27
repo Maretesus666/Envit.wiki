@@ -1,17 +1,15 @@
 # Wiki Envit
 
-
-Integrantes del grupo: 
-Francisco Colombo 
-Facundo Bellini
-Profesor:Pablo Jasinski 
+## Desarrolladores: 
+### Francisco Colombo 
+### Facundo Bellini
 
 
 
 
 
-introducción
-Objetivo
+## Introducción
+### Objetivo
 El objetivo del trabajo es desarrollar un videojuego en red de truco en 2D para PC, inspirado en el estilo y mecánicas del Balatro y Tic Card Toe. Se busca lograr una mezcla entre los dos en la cual uno pueda jugar contra otras personas al truco.
 Se desea lograr que, al finalizar el proyecto, se cumplan todos los objetivos propuestos, resultando en un videojuego en red funcional y atractivo. Este proyecto nos permitirá aplicar de manera práctica los conocimientos de programación vistos en la materia, desarrollo en red y diseño de juegos, fomentando tanto la creatividad como las habilidades técnicas.
 
@@ -19,44 +17,44 @@ Se desea lograr que, al finalizar el proyecto, se cumplan todos los objetivos pr
 
  
 
-Alcance
+### Alcance
 El alcance del proyecto "Envit" se desarrolla de la siguiente manera:
 Alcance Deseable:
 El proyecto idealmente incluirá además de el juego normal de truco, los sistemas de puntuación del envido y modificadores y/o objetos los cuales podrán ser utilizados dentro del juego, los cuales se dan a elección cada cierta cantidad de rondas y pueden cambiar el curso de la partida.
 Alcance Mínimo:
 En caso de no alcanzar el alcance deseable completo, se implementará como mínimo un juego de truco normal y corriente el cual se podrá jugar de forma multijugador contra otras personas se incluirá la jerarquía de cartas, rondas, sistema de puntos, truco, retruco y vale cuatro. 
-Temas a investigar
+## Temas a investigar
 
-Assets para su Utilización en el Proyecto
+### Assets para su Utilización en el Proyecto
 Gráficos y Sprites: Investigar recursos y técnicas para crear o adquirir sprites y tilesets que se adapten al estilo visual del juego.
 Animaciones: Aprender a crear y gestionar animaciones de personajes y elementos dentro del juego.
 
-Música y Efectos Sonoros
+### Música y Efectos Sonoros
 Bancos de Sonido: Identificar recursos donde se puedan obtener música y efectos sonoros libres de derechos o con las licencias adecuadas.
 
-Gestión del Proyecto
+### Gestión del Proyecto
 Control de versiones: Aprender a usar sistemas de control de versiones como Git para gestionar el código fuente del proyecto.
 
-Lógica del Juego y Reglas del Truco
+### Lógica del Juego y Reglas del Truco
 Reglas regionales del Truco.
 Flujo de una ronda: repartir, truco, cartas, puntos.
 Lógica de turnos, jerarquía de cartas (espada, basto, etc.).
 Evaluación de manos (quién gana, empates, etc.).
 
-Interfaz Gráfica (GUI)
+### Interfaz Gráfica (GUI)
 Diseño de la mesa, animaciones simples, interacción con cartas.
 Ventanas emergentes para declarar Truco, Retruco, etc.
 
-Multijugador Online
+### Multijugador Online
 transmisión de datos mediante protocolo UDP, TCP.
 
-Lógica de Baraja Española
+### Lógica de Baraja Española
 Generación de baraja española (40 cartas sin 8 ni 9).
 Mezcla, reparto aleatorio, control de cartas jugadas.
 Evaluación de combinaciones (valores jerárquicos del Truco).
 
 
-Descripción de la propuesta
+## Descripción de la propuesta
 
 Vista y Aspecto Gráfico:
 En la implementación gráfica, se tiene pensado un estilo de arte similar al de balatro, el cual es pixel art sencillo, pero manteniendo diseños tradicionales argentinos (ej: el tres de basto al principio).
@@ -75,23 +73,23 @@ Cartas Marcadas: deja una marca visible en una carta del otro jugador por el res
 	Vale cinco: permite cantar vale 5 después del vale 4.
 
 
-imagen de ejemplo, disposición de HUD no finales.
 
 
-Multijugador
-Descripción General
+## Multijugador
+### Descripción General
 La funcionalidad multijugador en "Envit" permite a dos jugadores enfrentarse en una partida de Truco en línea. La partida se desarrolla en tiempo real, sin límite de tiempo para cada jugada, lo que permite un ritmo más relajado y adaptable a los jugadores.
 Desarrollo de la partida:
 Antes de la primera partida puedes elegir diferentes objetos para empezar, luego, el anfitrión de la sala multijugador empieza como mano, el cual tira las cartas primero y gana en caso de empate, exceptuando que haya algún objeto en juego que defina el empate.
 Cada cierta cantidad de rondas se van a dar a elegir más objetos y se juega a 15 puntos, los cantos son los mismos que en el truco original y dan los mismos puntos.
-Aportes 
+
+## Aportes 
 El desarrollo del proyecto "Envit" aportará varias características y mejoras que aportaran a la cultura argentina y lo convierten en juego excepcional.
 
-1. Simulación de Reglas Tradicionales
+### 1. Simulación de Reglas Tradicionales
 Reproduce las reglas del Truco de forma precisa:
 Sistemas de puntos y manos.
 
-2. Estética y Ambientación
+### 2. Estética y Ambientación
 Diseño visual que evoque la cultura del Truco:
 Mesas de truco en bares, clubes o casas rurales.
 Mates, empanadas, vino, radio de fondo y ambientación sonora típica.
