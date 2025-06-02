@@ -61,16 +61,18 @@ En la implementación gráfica, se tiene pensado un estilo de arte similar al de
 La “cámara” tendrá vista cenital osea, que  el juego se va a ver desde arriba hacia abajo.
 
 Controles del Juego e interacción: 
-Controles: Para los controles del juego, solo el mouse se utiliza para interactuar con cartas, objetos,  para cantar truco y todos las demás interacciones. 
-interacción:Se muestran tres cartas en la mano de las cuales se selecciona una y se juega, a los costados hay botones para cantar truco, retruco,etc, en el momento adecuado y por último, también los objetos se utilizan con el ratón.
-Objetos,mecánicas y truco: 
-Objetos: Los cuales son inspirados en los “jockers” del balatro pero su utilización es similar a la del Tic Card Toe, en la cual algunos de estos objetos tendrán habilidades o efectos pasivos y activos, los cuales se activan mediante cierta condición o por acción del jugador. Algunos ejemplos de estos objetos son: 
-¿Qué miras bobo?: al activarse puedes ver una carta de el otro jugador. 3 manos de cooldown
-Cartas Marcadas: deja una marca visible en una carta del otro jugador por el resto de la partida que cualquier jugador puede ver siempre. Solo se utiliza una vez.
-	Palo borracho: convierte todos los 1 a 4 y todos los 4 a 1 de su respectivo palo. Pasiva.
-	Tablas
-	Escaleras: haces que una carta sea 1 rango más alto ej:  2 copas→ 3 copas. 3 manos de cooldown
-	Vale cinco: permite cantar vale 5 después del vale 4.
+### Controles:
+ Para los controles del juego, solo el mouse se utiliza para interactuar con cartas, objetos,  para cantar truco y todos las demás interacciones. 
+###interacción
+:Se muestran tres cartas en la mano de las cuales se selecciona una y se juega, a los costados hay botones para cantar truco, retruco,etc, en el momento adecuado y por último, también los objetos se utilizan con el ratón.
+###Objetos,mecánicas y truco: 
+###Objetos: 
+Los cuales son inspirados en los “jockers” del balatro pero su utilización es similar a la del Tic Card Toe, en la cual algunos de estos objetos tendrán habilidades o efectos pasivos y activos, los cuales se activan mediante cierta condición o por acción del jugador. Algunos ejemplos de estos objetos son: 
+* ¿Qué miras bobo?: al activarse puedes ver una carta de el otro jugador. 3 manos de cooldown
+* Cartas Marcadas: deja una marca visible en una carta del otro jugador por el resto de la partida que cualquier jugador puede ver siempre. Solo se utiliza una vez.
+* Palo borracho: convierte todos los 1 a 4 y todos los 4 a 1 de su respectivo palo. Pasiva. 
+* Escaleras: haces que una carta sea 1 rango más alto ej:  2 copas→ 3 copas. 3 manos de cooldown
+* Vale cinco: permite cantar vale 5 después del vale 4.pasiva.
 
 
 
