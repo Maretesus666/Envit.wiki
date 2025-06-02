@@ -17,11 +17,11 @@ Se desea lograr que, al finalizar el proyecto, se cumplan todos los objetivos pr
 
  
 
-### Alcance
+## Alcance
 El alcance del proyecto "Envit" se desarrolla de la siguiente manera:
-Alcance Deseable:
+###  Alcance Deseable:
 El proyecto idealmente incluirá además de el juego normal de truco, los sistemas de puntuación del envido y modificadores y/o objetos los cuales podrán ser utilizados dentro del juego, los cuales se dan a elección cada cierta cantidad de rondas y pueden cambiar el curso de la partida.
-Alcance Mínimo:
+###  Alcance Mínimo:
 En caso de no alcanzar el alcance deseable completo, se implementará como mínimo un juego de truco normal y corriente el cual se podrá jugar de forma multijugador contra otras personas se incluirá la jerarquía de cartas, rondas, sistema de puntos, truco, retruco y vale cuatro. 
 ## Temas a investigar
 
@@ -56,11 +56,11 @@ Evaluación de combinaciones (valores jerárquicos del Truco).
 
 ## Descripción de la propuesta
 
-Vista y Aspecto Gráfico:
+### Vista y Aspecto Gráfico:
 En la implementación gráfica, se tiene pensado un estilo de arte similar al de balatro, el cual es pixel art sencillo, pero manteniendo diseños tradicionales argentinos (ej: el tres de basto al principio).
 La “cámara” tendrá vista cenital osea, que  el juego se va a ver desde arriba hacia abajo.
 
-Controles del Juego e interacción: 
+## Controles del Juego e interacción: 
 ### Controles:
  Para los controles del juego, solo el mouse se utiliza para interactuar con cartas, objetos,  para cantar truco y todos las demás interacciones. 
 ### interacción
