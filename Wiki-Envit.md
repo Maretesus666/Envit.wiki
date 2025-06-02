@@ -1,6 +1,6 @@
 # Wiki Envit
 
-![basto](https://github.com/user-attachments/assets/7f3fe0ed-9674-4577-97ef-e9ccab5f2fa3)
+![basto](https://github.com/user-attachments/assets/0f2ae945-e2ac-4109-bbfc-4cde3ea21f60)
 
 ## Desarrolladores: 
 ### Francisco Colombo 
