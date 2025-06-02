@@ -63,10 +63,10 @@ La “cámara” tendrá vista cenital osea, que  el juego se va a ver desde arr
 Controles del Juego e interacción: 
 ### Controles:
  Para los controles del juego, solo el mouse se utiliza para interactuar con cartas, objetos,  para cantar truco y todos las demás interacciones. 
-###interacción
+### interacción
 :Se muestran tres cartas en la mano de las cuales se selecciona una y se juega, a los costados hay botones para cantar truco, retruco,etc, en el momento adecuado y por último, también los objetos se utilizan con el ratón.
-###Objetos,mecánicas y truco: 
-###Objetos: 
+## Objetos,mecánicas y truco: 
+### Objetos: 
 Los cuales son inspirados en los “jockers” del balatro pero su utilización es similar a la del Tic Card Toe, en la cual algunos de estos objetos tendrán habilidades o efectos pasivos y activos, los cuales se activan mediante cierta condición o por acción del jugador. Algunos ejemplos de estos objetos son: 
 * ¿Qué miras bobo?: al activarse puedes ver una carta de el otro jugador. 3 manos de cooldown
 * Cartas Marcadas: deja una marca visible en una carta del otro jugador por el resto de la partida que cualquier jugador puede ver siempre. Solo se utiliza una vez.
